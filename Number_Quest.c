@@ -5,6 +5,7 @@
  *  Game    : Number Quest - Guess the Secret Number
  *  Authors : Pragya Vinayak (Roll No. 26CSU087)
  *            Anica Arora    (Roll No. 26CSU119)
+ *            Yashit SOni    (Roll No. 26CSU101)
  *  Section : C
  *
  *  Description:
