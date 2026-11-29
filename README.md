@@ -8,7 +8,7 @@
 |------|----------|---------|--------------|
 | Pragya Vinayak | 26CSU087 | C | Coding, testing and documentation |
 | Anica Arora | 26CSU119 | C | Coding, testing and documentation |
-| Yashit Soni | 26CSU101 | C |  | Coding, testing and documentation |
+| Yashit Soni | 26CSU101 | C | Coding, testing and documentation |
 
 ## Description
 
